@@ -97,10 +97,10 @@ function initializeAppCallbackHell(userId) {
 
                     console.log('\n🎉 Приложение инициализировано!');
                     console.log('📊 Итоговые данные:');
-                    console.log('- Пользователь:', profileData.profile.name);
-                    console.log('- Email:', profileData.profile.email);
-                    console.log('- Уведомления:', notifications ? notifications.length : 0);
-                    console.log('- Друзья:', friends ? friends.length : 0);
+                    console.log('👤 Пользователь:', profileData.profile.name);
+                    console.log('💻- Email:', profileData.profile.email);
+                    console.log('🔔- Уведомления:', notifications ? notifications.length : 0);
+                    console.log('👥- Друзья:', friends ? friends.length : 0);
                 });
             });
         });
